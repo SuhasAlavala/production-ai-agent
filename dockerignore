@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+.git/
+steps/
+agent.py
+agent2.py
+
+
